@@ -1,0 +1,28 @@
+{
+  "hit_target_region": true,
+  "final_time_s": 88.3700000000083,
+  "final_position_m": {
+    "x": 19974.20159489441,
+    "y": 4993.080968869667,
+    "z": 9.184983000241639
+  },
+  "final_virtual_target_m": {
+    "x": 20070.710678118656,
+    "y": 5000.0,
+    "z": -70.71067811865476
+  },
+  "final_speed_mps": 250.0,
+  "final_gamma_deg": -18.97688802773559,
+  "final_psi_deg": 15.013197246638482,
+  "final_gamma_d_deg": -18.97688802773611,
+  "final_psi_d_deg": 15.013197246639855,
+  "final_gamma_error_deg": 5.088887490341627e-13,
+  "final_psi_error_deg": -1.3739996223922392e-12,
+  "final_direction_error_deg": 0.0,
+  "final_attack_direction_error_deg": 28.861069235239196,
+  "final_distance_to_target_m": 28.245258194772752,
+  "min_distance_to_target_m": 28.245258194772752,
+  "max_abs_az_cmd_mps2": 30.0,
+  "max_abs_ay_cmd_mps2": 30.0,
+  "terminal_capture_radius_m": 1000.0
+}
